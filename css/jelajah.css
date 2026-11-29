@@ -16,13 +16,12 @@
 }
 
 body {
-  font-family: var(--font-stack);
-  background: var(--bg-page);
-  color: var(--text-dark);
-  padding: 60px 80px 80px;
   min-height: 100vh;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+}
+
+#jelajah {
+  padding: 60px 80px 80px;
+  background: var(--bg-page);
 }
 
 .container {
@@ -437,7 +436,6 @@ input[type="radio"] {
 
 body {
   font-family: 'Helvetica Neue', Helvetica, 'Arimo', Arial, sans-serif;
-  background: var(--bg-page);
   color: var(--text-dark);
   -webkit-font-smoothing: antialiased;
 }

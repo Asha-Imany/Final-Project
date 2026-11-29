@@ -504,21 +504,25 @@ function render(id) {
   lucide.createIcons();
 }
 
-document.getElementById("readMore").addEventListener("click", function (e) {
-  e.preventDefault();
-  const desc2El = document.getElementById("dDesc2");
-  const isExpanded = this.dataset.expanded === "true";
+const readMoreBtn = document.getElementById("readMore");
 
-  if (isExpanded) {
-    desc2El.classList.add("desc-hidden");
-    this.textContent = "Baca selengkapnya.";
-    this.dataset.expanded = "false";
-  } else {
-    desc2El.classList.remove("desc-hidden");
-    this.textContent = "Tutup.";
-    this.dataset.expanded = "true";
-  }
-});
+if (readMoreBtn) {
+  readMoreBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+    const desc2El = document.getElementById("dDesc2");
+    const isExpanded = this.dataset.expanded === "true";
+
+    if (isExpanded) {
+      desc2El.classList.add("desc-hidden");
+      this.textContent = "Baca selengkapnya.";
+      this.dataset.expanded = "false";
+    } else {
+      desc2El.classList.remove("desc-hidden");
+      this.textContent = "Tutup.";
+      this.dataset.expanded = "true";
+    }
+  });
+}
 
 initMap();
 

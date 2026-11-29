@@ -33,9 +33,7 @@ html {
 
 body {
   font-family: var(--font-stack);
-  background: var(--bg-page);
   color: var(--text-dark);
-  padding: 60px 80px 80px;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -75,6 +73,13 @@ section {
   padding: 1.13rem 5vw;
   transition: background 0.3s;
 }
+
+.logo img {
+  width: 160px;  
+  height: auto;     
+  display: block;
+}
+
 
 .nav.solid {
   background: rgba(10, 18, 38, 0.92);

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="icon" href="img/logo.png">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+   <title>NUSATERRA</title>
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/desti.css">
+   <link rel="stylesheet" href="css/about.css">
+   <link rel="stylesheet" href="css/jelajah.css">
+   <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+       <symbol id="ikon-panah" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+           stroke-linecap="round" stroke-linejoin="round">
+           <line x1="5" y1="12" x2="19" y2="12" />
+           <polyline points="12 5 19 12 12 19" />
+       </symbol>
+   </svg>
+
+    <header class="nav" id="nav">
+        <a class="logo" href="#beranda">
+           <img src="img/logo.jpg" alt="logo NUSATERRA">
+        </a>
+        <nav class="nav-tengah" aria-label="Navigasi utama">
+           <a href="#beranda">Beranda</a>
+           <a href="#destinasi">Destinasi Unggulan</a>
+           <a href="#tentang">Tentang</a>
+           <a href="#jelajah">Jelajahi Nusantara</a>
+           <a href="#review">Review</a>
+        </nav>
+
+        <div class="nav-kanan">
+            <button id="btn-cari" class="ikon-cari" aria-label="Cari destinasi">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#1b2a4a" stroke-width="2.5"
+                   stroke-linecap="round" aria-hidden="true">
+                   <circle cx="11" cy="11" r="7" />
+                   <path d="M20 20l-4-4" />
+                </svg>
+            </button>
+            <span>Halo, Pengunjung!</span>
+        </div>
+   </header>
+
+    <main>
+        <section id="beranda" class="hero">
+           <div class="hero-bg" id="bg-a" aria-hidden="true"></div>
+           <div class="hero-bg" id="bg-b" aria-hidden="true"></div>
+           <div class="hero-gelap" aria-hidden="true"></div>
+
+            <ol class="rail" id="rail" aria-label="Pilih destinasi"></ol>
+
+            <div class="hero-teks" id="hero-teks">
+               <h1 id="hero-nama"></h1>
+               <p id="hero-deskripsi" class="hero-deskripsi"></p>
+               <a href="#destinasi" class="btn-explore">Jelajahi <span class="panah">&rarr;</span></a>
+            </div>
+
+            <div class="kartu-wrap" id="hero-kartu"></div>
+            <div class="titik" id="titik"></div>
+        </section>
+
+        <section id="destinasi" class="destination">
+            <div class="sec-destination">
+                <h1>Destinasi Unggulan</h1>
+                <p>
+                   Jelajahi keindahan pulau-pulau Nusantara, mulai dari pantai tropis hingga panorama alam
+                   yang memukau. Temukan beragam destinasi pilihan dan pesona wisata Indonesia di setiap perjalanan.
+                </p>
+
+
+                <div class="button">
+                   <button class="button-color active" data-daerah="semua">Semua</button>
+                   <button class="button-color" data-daerah="bali">Bali</button>
+                   <button class="button-color" data-daerah="yogyakarta">Yogyakarta</button>
+                   <button class="button-color" data-daerah="ntt">NTT</button>
+                   <button class="button-color" data-daerah="lombok">Lombok</button>
+                   <button class="button-color" data-daerah="papua">Papua</button>
+                </div>
+                <div id="cards"></div>
+           </div>
+        </section>
+
+        <section id="tentang" class="about-hero" >
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                <source src="img/bout.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div  class="about-hero-content">
+                <h1>Menjelajahi Keindahan, <br>Merayakan Setiap Perjalanan</h1>
+                <p>Kami percaya setiap sudut Nusantara menyimpan cerita<br> 
+                    indah untuk di temukan. Hadir untuk menemani Anda<br>
+                    menjelajahi pesona alam dan keindahan tersembunyi Indonesia.</p>
+            </div>
+        </section>
+
+        <section id="jelajah">
+           <div class="container">
+            <div class="header">
+                <h1 class="header-title">Jelajah Nusantara</h1>
+            </div>
+
+            <input type="radio" name="tab" id="tab1" checked>
+            <input type="radio" name="tab" id="tab2">
+            <input type="radio" name="tab" id="tab3">
+            <input type="radio" name="tab" id="tab4">
+            <input type="radio" name="tab" id="tab5">
+
+            <div class="tabs">
+                <label for="tab1" class="tab-label">Semua rute</label>
+                <label for="tab2" class="tab-label">Bahari &amp; Pulau</label>
+                <label for="tab3" class="tab-label">Gunung &amp; Alam</label>
+                <label for="tab4" class="tab-label">Budaya &amp; Sejarah</label>
+                <label for="tab5" class="tab-label">Kuliner lokal</label>
+            </div>
+
+            <div class="tab-content content1">
+                <article class="card">
+                    <img src="img/wayag.webp" alt="Gugusan pulau Wayag, Raja Ampat" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Bahari &amp; Pulau</span>
+                        <span class="badge-dur">4H 3M</span>
+                    </div>
+
+                    <div class="card-bottom">
+                        <div class="card-location">Papua Barat Daya</div>
+                        <h3 class="card-title">Ekspedisi Gugusan Pulau Wayag</h3>
+
+                        <div class="card-divider">
+                            <div class="card-footer">
+                                <div class="card-price-wrap">
+                                    <span class="card-price-label">Mulai dari</span>
+                                    <span class="card-price">Rp 6.850.000</span>
+                                </div>
+                               <a href="detail.html?id=wayag" class="card-btn" aria-label="Lihat detail Ekspedisi Gugusan Pulau Wayag">
+                                   <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                               </a>
+                           </div>
+                       </div>
+                   </article>
+
+                    <article class="card">
+                       <img src="img/ijen.jpg" alt="Kawah Ijen dan kawasan Tengger" loading="lazy">
+                       <div class="card-overlay"></div>
+                       <div class="card-top">
+                           <span class="badge-cat">Gunung &amp; Alam</span>
+                           <span class="badge-dur">3H 2M</span>
+                       </div>
+                       <div class="card-bottom">
+                           <div class="card-location">Jawa Timur</div>
+                           <h3 class="card-title">Jejak Matahari Terbit Tengger &amp; Ijen</h3>
+                           <div class="card-divider"></div>
+                           <div class="card-footer">
+                               <div class="card-price-wrap">
+                                   <span class="card-price-label">Mulai dari</span>
+                                   <span class="card-price">Rp 3.850.000</span>
+                               </div>
+                               <a href="detail.html?id=bromo" class="card-btn" aria-label="Lihat detail Jejak Matahari Terbit Tengger dan Ijen">
+                                   <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                               </a>
+                           </div>
+                       </div>
+                   </article>
+
+                    <article class="card">
+                       <img src="img/gadang.jpg" alt="Rumah Gadang Minangkabau" loading="lazy">
+                       <div class="card-overlay"></div>
+                       <div class="card-top">
+                           <span class="badge-cat">Budaya &amp; Sejarah</span>
+                           <span class="badge-dur">3H 2M</span>
+                       </div>
+                       
+                       <div class="card-bottom">
+                           <div class="card-location">Sumatera Barat</div>
+                           <h3 class="card-title">Warisan Ranah Minang &amp; Ngarai Sianok</h3>
+                           <div class="card-divider"></div>
+                           <div class="card-footer">
+                               <div class="card-price-wrap">
+                                   <span class="card-price-label">Mulai dari</span>
+                                   <span class="card-price">Rp 3.450.000</span>
+                               </div>
+                               <a href="detail.html?id=minang" class="card-btn" aria-label="Lihat detail Warisan Ranah Minang dan Ngarai Sianok">
+                                   <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                               </a>
+                           </div>
+                       </div>
+                   </article>
+            </div>
+
+            <div class="tab-content content2">
+                <article class="card">
+                    <img src="img/wakatobi.jpg" alt="Taman laut Wakatobi" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Bahari &amp; Pulau</span>
+                        <span class="badge-dur">4H 3M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Sulawesi Tenggara</div>
+                        <h3 class="card-title">Surga Terumbu Karang Taman Laut Wakatobi</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                        <div class="card-price-wrap">
+                            <span class="card-price-label">Mulai dari</span>
+                            <span class="card-price">Rp 5.200.000</span>
+                        </div>
+                            <a href="detail.html?id=wakatobi" class="card-btn" aria-label="Lihat detail Taman Laut Wakatobi">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/karimunjawa.jpg" alt="Pantai Kepulauan Karimunjawa" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Bahari &amp; Pulau</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Jawa Tengah</div>
+                        <h3 class="card-title">Pesona Pasir Putih Kepulauan Karimunjawa</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 2.750.000</span>
+                            </div>
+                            <a href="detail.html?id=karimunjawa" class="card-btn" aria-label="Lihat detail Kepulauan Karimunjawa">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/nusa-penida.webp" alt="Tebing dan laut biru Nusa Penida" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Bahari &amp; Pulau</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Bali</div>
+                        <h3 class="card-title">Pesona Tebing Karang &amp; Laut Biru Nusa Penida</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 2.950.000</span>
+                            </div>
+                            <a href="detail.html?id=nusapenida" class="card-btn" aria-label="Lihat detail Nusa Penida">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                   </article>
+            </div>
+
+            <div class="tab-content content3">
+                <article class="card">
+                    <img src="img/rinjani.jpg" alt="Puncak Gunung Rinjani" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Gunung &amp; Alam</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Nusa Tenggara Barat</div>
+                        <h3 class="card-title">Menembus Awan di Puncak Rinjani</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 3.950.000</span>
+                            </div>
+                            <a href="detail.html?id=rinjani" class="card-btn" aria-label="Lihat detail Puncak Rinjani">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/dieng.jpg" alt="Dataran Tinggi Dieng" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Gunung &amp; Alam</span>
+                        <span class="badge-dur">2H 1M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Jawa Tengah</div>
+                        <h3 class="card-title">Negeri di Atas Awan Dataran Tinggi Dieng</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 1.850.000</span>
+                            </div>
+                            <a href="detail.html?id=dieng" class="card-btn" aria-label="Lihat detail Dataran Tinggi Dieng">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/gunung-tujuh.webp" alt="Danau Gunung Tujuh" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Gunung &amp; Alam</span>
+                        <span class="badge-dur">4H 3M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Jambi</div>
+                        <h3 class="card-title">Pesona Atap Sumatera &amp; Danau Gunung Tujuh</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                             <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 3.300.000</span>
+                            </div>
+                            <a href="detail.html?id=kerinci" class="card-btn" aria-label="Lihat detail Danau Gunung Tujuh">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="tab-content content4">
+                <article class="card">
+                    <img src="img/maimun.jpeg" alt="Istana Maimun, Medan" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Budaya &amp; Sejarah</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Sumatera Utara</div>
+                        <h3 class="card-title">Kejayaan Kesultanan Deli &amp; Istana Maimun</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 2.900.000</span>
+                            </div>
+                            <a href="detail.html?id=deli" class="card-btn" aria-label="Lihat detail Istana Maimun">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/serambi-mekkah.jpg" alt="Masjid Raya Baiturrahman, Aceh" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Budaya &amp; Sejarah</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Banda Aceh</div>
+                        <h3 class="card-title">Jejak Sejarah Kesultanan Serambi Mekkah</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 3.150.000</span>
+                            </div>
+                            <a href="detail.html?id=aceh" class="card-btn" aria-label="Lihat detail Kesultanan Serambi Mekkah">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/bali.avif" alt="Budaya dan tradisi Ubud, Bali" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Budaya &amp; Sejarah</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Bali</div>
+                        <h3 class="card-title">Harmoni Tradisi Ubud &amp; Tabanan Selatan</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 3.800.000</span>
+                            </div>
+                            <a href="detail.html?id=ubud" class="card-btn" aria-label="Lihat detail Tradisi Ubud dan Tabanan Selatan">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="tab-content content5">
+                <article class="card">
+                    <img src="img/kopi.avif" alt="Kopi khas Priangan" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Kuliner lokal</span>
+                        <span class="badge-dur">2H 1M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Jawa Barat</div>
+                        <h3 class="card-title">Wisata Rasa Klasik &amp; Kopi Priangan</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 1.650.000</span>
+                            </div>
+                            <a href="detail.html?id=bandung" class="card-btn" aria-label="Lihat detail Wisata Rasa Klasik dan Kopi Priangan">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/coto-mksr.jpg" alt="Semangkuk Coto Makassar" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Kuliner lokal</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Sulawesi Selatan</div>
+                        <h3 class="card-title">Cita Rasa Rempah Coto &amp; Pallubasa Losari</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 2.750.000</span>
+                            </div>
+                            <a href="detail.html?id=makassar" class="card-btn" aria-label="Lihat detail Coto dan Pallubasa Losari">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="img/pempek.jpg" alt="Pempek khas Palembang" loading="lazy">
+                    <div class="card-overlay"></div>
+                    <div class="card-top">
+                        <span class="badge-cat">Kuliner lokal</span>
+                        <span class="badge-dur">3H 2M</span>
+                    </div>
+                    <div class="card-bottom">
+                        <div class="card-location">Sumatera Selatan</div>
+                        <h3 class="card-title">Jelajah Kuliner Sungai Musi &amp; Pempek Asli</h3>
+                        <div class="card-divider"></div>
+                        <div class="card-footer">
+                            <div class="card-price-wrap">
+                                <span class="card-price-label">Mulai dari</span>
+                                <span class="card-price">Rp 2.550.000</span>
+                            </div>
+                            <a href="detail.html?id=palembang" class="card-btn" aria-label="Lihat detail Kuliner Sungai Musi dan Pempek">
+                                <svg aria-hidden="true"><use href="#ikon-panah" /></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+       </section>
+
+    <section id="review" class="rating-section">
+      <div class="rating-header">
+        <h1>Rating dari pengguna</h1>
+        <p>
+          Ini adalah beberapa rating dari para pengguna, Lihat bagaimana para
+          pengguna menilai website kami dan tuliskan pengalamanmu!
+        </p>
+      </div>
+
+      <div class="rating-wrapper">
+        <div class="review-form">
+          <form id="form-rating">
+            <div class="form-group">
+              <label for="input-nama">Nama</label>
+              <input
+                type="text"
+                id="input-nama"
+                class="input-nama"
+                name="nama"
+                placeholder="Nama lengkap Anda"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="input-rating">Rating Anda</label>
+              <select id="input-rating" class="input-rating" name="rating">
+                <option value="" selected disabled>
+                  Pilih bintang untuk kami
+                </option>
+                <option value="5">5</option>
+                <option value="4">4</option>
+                <option value="3">3</option>
+                <option value="2">2</option>
+                <option value="1">1</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="input-review">Pesan dari Anda</label>
+              <textarea
+                id="input-review"
+                name="pesan"
+                placeholder="Tuliskan pesan dari Anda untuk kami / pengguna lain."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Kirim pesan ></button>
+          </form>
+        </div>
+        <div class="reviews">
+          <div class="review-list" id="daftar-review"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+     <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="img/logo.jpg" alt="logo NUSATERRA">
+                <p class="footer-desc">
+                Temukan keindahan Indonesia dan ciptakan pengalaman perjalanan yang tak terlupakan bersama Nusaterra.
+                </p>
+
+                <div class="footer-social">
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-facebook-fill"></i>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-tiktok-fill"></i>
+                </div>
+            </div>
+
+            <div>
+                <p class="footer-heading">Jelajahi</p>
+                <ul class="footer-links">
+                    <li><a href="">meonk</a></li>
+                    <li><a href="">meonk</a></li>
+                    <li><a href="">meonk</a></li>
+                    <li><a href="">meonk</a></li>
+                </ul>
+            </div>
+
+             <div>
+                <p class="footer-heading">Informasi</p>
+                <ul class="footer-links">
+                    <li><a href="">miaw</a></li>
+                    <li><a href="">miaw</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <p class="footer-heading">Layanan</p>
+                <ul class="footer-links">
+                    <li><a href="">miaw</a></li>
+                    <li><a href="">miaw</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 NUSATERRA. All rights reserved.</span>
+            </div>
+
+            <div class="footer-art" aria-hidden="true"></div>
+            </div>
+        </footer>
+    </main>
+
+   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+   <script src="js/data.js"></script>
+   <script src="js/dest.js"></script>
+   <script src="js/app.js"></script>
+   <script src="js/form.js"></script>
+</body>
+</html>

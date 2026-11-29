@@ -1,4 +1,4 @@
-const tombol = document.querySelectorAll(".button-color");
+(() => {const tombol = document.querySelectorAll(".button-color");
 
     tombol.forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -7,10 +7,10 @@ const tombol = document.querySelectorAll(".button-color");
       });
     });
 
-const $ = (s) => document.querySelector(s);
-const $$ = (s) => document.querySelectorAll(s);
+const qs = (s) => document.querySelector(s);
+const qsa = (s) => document.querySelectorAll(s);
 
-const cards = $("#cards");
+const cards = qs("#cards");
 
 const kartuHTML = ({ nama, daerah, badge, deskripsi, tag, foto }) => `
   <article style="background-image: url('${foto}')">
@@ -31,7 +31,7 @@ const kartuHTML = ({ nama, daerah, badge, deskripsi, tag, foto }) => `
     </div>
   </article>`;
 
-const render = (daerah = "semua") => {
+const renderDest = (daerah = "semua") => {
   const data = DESTINASI_UNGGULAN.filter((d) =>
     daerah === "semua" ? d.perwakilan : d.daerah.toLowerCase() === daerah
   );
@@ -42,7 +42,7 @@ const render = (daerah = "semua") => {
 tombol.forEach((btn) => {
   btn.addEventListener("click", () => {
     tombol.forEach((b) => b.classList.toggle("active", b === btn));
-    render(btn.dataset.daerah);
+    renderDest(btn.dataset.daerah);
   });
 });
 
@@ -51,4 +51,4 @@ cards.addEventListener("click", (e) => {
   if (daerah) $(`.button-color[data-daerah="${daerah}"]`).click();
 });
 
-render();
+renderDest();})();
