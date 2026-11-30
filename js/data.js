@@ -270,8 +270,8 @@ const daerah = {
     nama: "Danau Kelimutu, NTT",
     foto: "img/kelimutu.jpg",
     deskripsi: "Nikmati pesona Danau Kelimutu dengan tiga danau kawah berwarna unik yang berpadu dengan panorama pegunungan yang begitu memikat.",
-    tentang: "Danau Kelimutu menjadi salah satu ikon wisata alam di Pulau Flores.",
-    fakta: "Warna air danau dapat berubah, antara lain karena aktivitas vulkanik.",
+    tentang: "Danau Kelimutu merupakan destinasi wisata unik di Flores, NTT, yang terletak di puncak Gunung Kelimutu pada ketinggian sekitar 1.690 mdpl. Daya tarik utamanya adalah tiga danau kawah dengan warna air berbeda, dikelilingi panorama pegunungan, udara sejuk, dan keindahan matahari terbit.",
+    fakta: "Taman Nasional Kelimutu menjadi habitat burung Garugiwa yang dikenal memiliki suara kicauan merdu.",
     aktivitas: [
       { judul: "Menikmati panorama", teks: "Melihat pemandangan dari view point.", foto: "img/panorama.jpg" },
       { judul: "Trekking ringan", teks: "Berjalan lewat jalur wisata resmi.", foto: "img/trekking.jpg" },
