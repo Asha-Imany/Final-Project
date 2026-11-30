@@ -19,7 +19,6 @@ body {
   font-family: var(--font-stack);
   background: var(--bg-page);
   color: var(--text-dark);
-  padding: 60px 80px 80px;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -31,6 +30,8 @@ body {
 }
 
 #jelajah {
+  padding: 60px 80px 80px;
+  background: var(--bg-page);
   scroll-margin-top: 6.5rem;
 }
 
@@ -263,7 +264,7 @@ input[type="radio"] {
 
 /* tablet */
 @media (max-width: 1024px) {
-  body {
+  #jelajah {
     padding: 40px 40px 60px;
   }
 
@@ -291,7 +292,7 @@ input[type="radio"] {
 
 /* tablet */
 @media (max-width: 900px) {
-  body {
+  #jelajah {
     padding: 32px 28px 48px;
   }
 
@@ -315,7 +316,7 @@ input[type="radio"] {
 
 /* hp kecil */
 @media (max-width: 640px) {
-  body {
+  #jelajah {
     padding: 24px 16px 40px;
   }
 
@@ -403,7 +404,7 @@ input[type="radio"] {
 }
 
 @media (max-width: 400px) {
-  body {
+  #jelajah {
     padding: 16px 12px 32px;
   }
 
