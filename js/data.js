@@ -245,6 +245,47 @@ const DESTINASI_UNGGULAN = [
   },
 ]
 
+const daerah = {
+  "labuan-bajo": {
+    nama: "Labuan Bajo, NTT",
+    foto: "img/labuan.jpg",
+    deskripsi: "Jelajahi keindahan Labuan Bajo dengan perairan biru, gugusan pulau yang eksotis, dan panorama alam yang memukau.",
+    tentang: "Labuan Bajo berada di ujung barat Pulau Flores dan menjadi pintu gerbang menuju Taman Nasional Komodo.",
+    fakta: "Taman Nasional Komodo diakui UNESCO sebagai Situs Warisan Dunia sejak 1991.",
+    aktivitas: [
+      { judul: "Trekking di Pulau Padar", teks: "Mendaki bukit untuk melihat lekuk teluk yang ikonik.", foto: "img/padar.jpg" },
+      { judul: "Melihat komodo", teks: "Mengamati komodo di habitat aslinya bersama ranger.", foto: "img/komodo.jpg" },
+      { judul: "Snorkeling di Pink Beach", teks: "Menikmati laut jernih di pantai berpasir kemerahmudaan.", foto: "img/pink-beach.jpg" }
+    ],
+    penginapan: "Pilihan menginap ada di pusat kota Labuan Bajo dan kawasan Pantai Waecicu.",
+    kuliner: "Ikan kuah asam dan kompiang, roti khas Manggarai.",
+    lainnya: [
+      { nama: "Danau Kelimutu", daerah: "Ende, NTT", foto: "img/kelimutu.jpg", link: "daerah.html?id=kelimutu" },
+      { nama: "Wae Rebo", daerah: "Manggarai, NTT", foto: "img/wae-rebo.jpg", link: "https://www.google.com/maps/search/?api=1&query=Wae+Rebo+Manggarai" }
+    ],
+    maps: "https://www.google.com/maps/search/?api=1&query=Labuan+Bajo"
+  },
+
+  "kelimutu": {
+    nama: "Danau Kelimutu, NTT",
+    foto: "img/kelimutu.jpg",
+    deskripsi: "Tiga danau kawah di Ende dengan warna air yang bisa berubah.",
+    tentang: "Danau Kelimutu menjadi salah satu ikon wisata alam di Pulau Flores.",
+    fakta: "Warna air danau dapat berubah, antara lain karena aktivitas vulkanik.",
+    aktivitas: [
+      { judul: "Menikmati panorama", teks: "Melihat pemandangan dari view point.", foto: "img/panorama.jpg" },
+      { judul: "Trekking ringan", teks: "Berjalan lewat jalur wisata resmi.", foto: "img/trekking.jpg" },
+      { judul: "Fotografi alam", teks: "Mengabadikan suasana pagi.", foto: "img/foto-alam.jpg" }
+    ],
+    penginapan: "Penginapan tersedia di Desa Moni dan Kota Ende.",
+    kuliner: "Coba jagung titi, camilan khas Flores Timur dan Lembata.",
+    lainnya: [
+      { nama: "Labuan Bajo", daerah: "Manggarai Barat, NTT", foto: "img/labuan-bajo.jpg", link: "daerah.html?id=labuan-bajo" }
+    ],
+    maps: "https://www.google.com/maps/search/?api=1&query=Danau+Kelimutu"
+  }
+};
+
 const dataAwalReview = [
   {
     id: "rev-1",

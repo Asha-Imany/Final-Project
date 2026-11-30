@@ -8,7 +8,6 @@
     });
 
 const qs = (s) => document.querySelector(s);
-const qsa = (s) => document.querySelectorAll(s);
 
 const cards = qs("#cards");
 
@@ -22,11 +21,11 @@ const kartuHTML = ({ nama, daerah, badge, deskripsi, tag, foto }) => `
 
       <div class="bawah">
         <div class="tags">${tag.map((t) => `<span>${t}</span>`).join("")}</div>
-        <button class="panah" data-daerah="${daerah.toLowerCase()}">
+        <a href="daerah.html?id=${nama.toLowerCase().replaceAll(" ", "-")}" class="panah" aria-label="Lihat detail ${nama}">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 12h16M13 5l7 7-7 7"/>
             </svg>
-        </button>
+        </a>
       </div>
     </div>
   </article>`;
@@ -44,11 +43,6 @@ tombol.forEach((btn) => {
     tombol.forEach((b) => b.classList.toggle("active", b === btn));
     renderDest(btn.dataset.daerah);
   });
-});
-
-cards.addEventListener("click", (e) => {
-  const daerah = e.target.closest(".panah")?.dataset.daerah;
-  if (daerah) $(`.button-color[data-daerah="${daerah}"]`).click();
 });
 
 renderDest();})();
