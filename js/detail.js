@@ -282,11 +282,11 @@ const PACKAGES = {
       ["cup-soda", "Air Mineral & Camilan"]
     ],
     images: [
-      "img/maimun1.jpg",
-      "img/maimun2.jpg",
+      "img/maimun1.jpeg",
+      "img/maimun2.jpeg",
       "img/maimun3.jpg",
-      "img/maimun4.jpg",
-      "img/maimun5.jpg"
+      "img/maimun4.jpeg",
+      "img/maimun5.jpeg"
     ]
   },
   aceh: {
@@ -340,11 +340,11 @@ const PACKAGES = {
       ["cup-soda", "Air Mineral & Camilan"]
     ],
     images: [
-      "ubud1.jpg",
-      "ubud2.jpg",
-      "ubud3.avif",
-      "ubud4.jpg",
-      "ubud5.jpg"
+      "img/ubud1.jpg",
+      "img/ubud2.jpg",
+      "img/ubud3.avif",
+      "img/ubud4.jpg",
+      "img/ubud5.jpg"
     ]
   },
   bandung: {
@@ -522,6 +522,19 @@ if (readMoreBtn) {
       this.dataset.expanded = "true";
     }
   });
+}
+
+const backBtn = document.querySelector(".back-btn");
+
+if (backBtn) {
+  let origin = null;
+  try {
+    origin = sessionStorage.getItem("nusaterra:jelajahPage");
+  } catch (e) {
+    origin = null;
+  }
+  if (origin !== "all.html" && origin !== "jelajah.html") origin = "all.html";
+  backBtn.href = origin === "all.html" ? "all.html#jelajah" : "jelajah.html";
 }
 
 initMap();
