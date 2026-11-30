@@ -62,7 +62,7 @@ if (!data) {
       ${data.lainnya.map((d) => `
         <a class="kartu" href="${d.link}">
           <img src="${d.foto}" alt="${d.nama}">
-          <span class="isi"><h3>${d.nama}</h3>${d.daerah}</span>
+          <span class="isi"><h3>${d.nama}</h3></span>
         </a>`).join("")}
     </div>
 
