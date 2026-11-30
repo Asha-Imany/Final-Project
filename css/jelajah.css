@@ -16,17 +16,22 @@
 }
 
 body {
-  min-height: 100vh;
-}
-
-#jelajah {
-  padding: 60px 80px 80px;
+  font-family: var(--font-stack);
   background: var(--bg-page);
+  color: var(--text-dark);
+  padding: 60px 80px 80px;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 .container {
   max-width: 1280px;
   margin: 0 auto;
+}
+
+#jelajah {
+  scroll-margin-top: 6.5rem;
 }
 
 .header {
@@ -436,6 +441,7 @@ input[type="radio"] {
 
 body {
   font-family: 'Helvetica Neue', Helvetica, 'Arimo', Arial, sans-serif;
+  background: var(--bg-page);
   color: var(--text-dark);
   -webkit-font-smoothing: antialiased;
 }

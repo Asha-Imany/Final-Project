@@ -524,6 +524,19 @@ if (readMoreBtn) {
   });
 }
 
+const backBtn = document.querySelector(".back-btn");
+
+if (backBtn) {
+  let origin = null;
+  try {
+    origin = sessionStorage.getItem("nusaterra:jelajahPage");
+  } catch (e) {
+    origin = null;
+  }
+  if (origin !== "all.html" && origin !== "jelajah.html") origin = "all.html";
+  backBtn.href = origin === "all.html" ? "all.html#jelajah" : "jelajah.html";
+}
+
 initMap();
 
 const params = new URLSearchParams(window.location.search);
