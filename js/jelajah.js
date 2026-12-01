@@ -24,8 +24,8 @@
   const savedRadio = saved ? document.getElementById(saved) : null;
   if (savedRadio && savedRadio.name === "tab") savedRadio.checked = true;
 
-  const page = location.pathname.split("/").pop() || "all.html";
-  if (page === "all.html" || page === "jelajah.html") write(PAGE_KEY, page);
+  const page = location.pathname.split("/").pop() || "index.html";
+  if (page === "index.html" || page === "jelajah.html") write(PAGE_KEY, page);
 
   radios.forEach(function (radio) {
     radio.addEventListener("change", function () {

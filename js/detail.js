@@ -533,8 +533,8 @@ if (backBtn) {
   } catch (e) {
     origin = null;
   }
-  if (origin !== "all.html" && origin !== "jelajah.html") origin = "all.html";
-  backBtn.href = origin === "all.html" ? "all.html#jelajah" : "jelajah.html";
+  if (origin !== "index.html" && origin !== "jelajah.html") origin = "index.html";
+  backBtn.href = origin === "index.html" ? "index.html#jelajah" : "jelajah.html";
 }
 
 initMap();

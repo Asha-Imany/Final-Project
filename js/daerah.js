@@ -1,7 +1,7 @@
 const app = document.getElementById("app");
 const id = new URLSearchParams(location.search).get("id") 
 const data = Object.hasOwn(daerah, id) ? daerah[id] : null;
-const kembali = '<p><a href="all.html#destinasi">← Kembali ke Destinasi Unggulan</a></p>';
+const kembali = '<p><a href="index.html#destinasi">← Kembali ke Destinasi Unggulan</a></p>';
 
 if (!data) {
   app.innerHTML = kembali + "<h1>Destinasi belum tersedia.</h1>";
