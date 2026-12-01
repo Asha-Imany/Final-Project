@@ -147,4 +147,189 @@
   background: linear-gradient(to bottom, #0F2A7A73, #0F2A7A26, #0F2A7A8C);
 }
 
-   
+/* responsive */
+@media (max-width: 1200px) {
+    .destination {
+        padding: 40px;
+    }
+
+    .sec-destination h1 {
+        margin-top: 64px;
+        font-size: 40px;
+    }
+
+    #cards article {
+        flex: 0 0 330px;
+    }
+}
+
+@media (max-width: 993px) {
+    .destination {
+        padding: 32px;
+    }
+
+    .sec-destination {
+        padding: 40px 24px;
+    }
+
+    .sec-destination h1 {
+        margin-top: 56px;
+        font-size: 36px;
+    }
+
+    .sec-destination p {
+        max-width: 100%;
+        font-size: 15px;
+    }
+
+    .button-color {
+        padding: 10px 24px;
+    }
+
+    #cards {
+        padding-bottom: 8px;
+    }
+
+    #cards article {
+        flex: 0 0 310px;
+        height: 360px;
+    }
+}
+
+@media (max-width: 768px) {
+    .destination {
+        padding: 24px;
+    }
+
+    .sec-destination {
+        padding: 32px 20px;
+    }
+
+    .sec-destination h1 {
+        margin-top: 40px;
+        font-size: 32px;
+    }
+
+    .sec-destination .button {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        justify-content: safe center;
+        gap: 10px;
+        margin: 24px 0 28px;
+        padding-bottom: 6px;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .sec-destination .button::-webkit-scrollbar {
+        display: none;
+    }
+
+    .button-color {
+        flex: 0 0 auto;
+        padding: 10px 24px;
+        font-size: 14px;
+        white-space: nowrap;
+        scroll-snap-align: start;
+    }
+
+    #cards article {
+        flex: 0 0 290px;
+        height: 350px;
+    }
+}
+
+@media (max-width: 617px) {
+    .destination {
+        padding: 16px;
+    }
+
+    .sec-destination {
+        padding: 28px 16px;
+    }
+
+    .sec-destination h1 {
+        margin-top: 32px;
+        font-size: 28px;
+    }
+
+    .sec-destination p {
+        margin-bottom: 24px;
+        font-size: 14px;
+    }
+
+    .sec-destination .button {
+        gap: 8px;
+    }
+
+    .button-color {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    #cards article {
+        flex: 0 0 82%;
+        height: 340px;
+    }
+
+    #cards h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 450px) {
+    .destination {
+        padding: 12px;
+    }
+
+    .sec-destination {
+        padding: 24px 12px;
+    }
+
+    .sec-destination h1 {
+        margin-top: 24px;
+        font-size: 24px;
+    }
+
+    .sec-destination p {
+        font-size: 13px;
+    }
+
+    .sec-destination .button {
+        gap: 6px;
+    }
+
+    .button-color {
+        padding: 9px 18px;
+        font-size: 12px;
+    }
+
+    #cards article {
+        flex: 0 0 88%;
+        height: 320px;
+        border-radius: 16px;
+    }
+
+    #cards .isi {
+        padding: 16px;
+    }
+
+    #cards .badge {
+        top: 12px;
+        left: 12px;
+        font-size: 11px;
+    }
+
+    #cards .tags span {
+        padding: 4px 10px;
+        font-size: 11px;
+    }
+
+    #cards .panah {
+        width: 38px;
+        height: 38px;
+    }
+}

@@ -1,5 +1,3 @@
-console.log("daerah.js jalan");
-console.log(typeof daerah, typeof destinasi);
 const app = document.getElementById("app");
 const id = new URLSearchParams(location.search).get("id") 
 const data = Object.hasOwn(daerah, id) ? daerah[id] : null;

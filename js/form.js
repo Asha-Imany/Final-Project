@@ -18,7 +18,6 @@ function simpanData() {
   localStorage.setItem(KUNCI_STORAGE, JSON.stringify(daftarReview));
 }
 
-
 document.addEventListener("DOMContentLoaded", () => {
   muatData();
   tampilkanDaftarReview();
@@ -39,7 +38,6 @@ function buatBintang(jumlah) {
       hasil += `<span class="star">★</span>`;
     }
   }
-
   return hasil;
 }
 
@@ -79,7 +77,6 @@ function amankanTeks(teks) {
   return elemen.innerHTML;
 }
 
-// ---------- TAMPILKAN ----------
 function tampilkanDaftarReview() {
   const daftar = document.getElementById("daftar-review");
 
@@ -117,7 +114,6 @@ function buatKartuReview(review) {
   return kartu;
 }
 
-// ---------- KIRIM FORM ----------
 function handleFormSubmit(event) {
   event.preventDefault();
 
@@ -143,7 +139,7 @@ function handleFormSubmit(event) {
     waktu: Date.now(),
   };
 
-  daftarReview.unshift(reviewBaru); // terbaru di paling atas
+  daftarReview.unshift(reviewBaru); 
   simpanData();
   tampilkanDaftarReview();
   form.reset();
