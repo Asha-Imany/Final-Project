@@ -14,7 +14,6 @@
     try {
       sessionStorage.setItem(key, value);
     } catch (e) {
-      /* storage diblokir, abaikan */
     }
   }
 
