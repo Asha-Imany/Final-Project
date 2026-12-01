@@ -25,7 +25,6 @@ let destinasi = ambil(KEY_DESTINASI, DESTINASI_AWAL);
 let aktif = 0;
 let slot = 0;
 let timer;
-
 simpan(KEY_DESTINASI, destinasi);
 
 const bintang = (n) => "★".repeat(n) + "☆".repeat(5 - n);
