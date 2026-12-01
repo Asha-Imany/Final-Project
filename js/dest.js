@@ -8,7 +8,6 @@
     });
 
 const qs = (s) => document.querySelector(s);
-
 const cards = qs("#cards");
 
 const kartuHTML = ({ nama, daerah, badge, deskripsi, tag, foto }) => `

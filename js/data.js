@@ -653,12 +653,12 @@ const daerah = {
     tentang: "Kawasan ini terdiri dari gugusan pulau-pulau tropis yang terkenal dengan air laut sebening kristal, pantai berpasir putih, serta gugusan bukit karst yang menjulang di tengah lautan.",
     fakta: "Raja Ampat terdiri dari empat pulau utama, yaitu Waigeo, Batanta, Salawati, dan Misool, serta banyak pulau kecil di sekitarnya",
     aktivitas: [
-      { judul: "Menjelajahi Kepulauan Wayag", teks: "Pengunjung dapat menikmati keindahan gugusan pulau karst dengan bentuk unik yang dikelilingi laguna biru jernih.", foto: "img/surf.webp" },
-      { judul: "Diving Bersama Biota Laut", teks: "Jika beruntung, penyelam dapat melihat penyu, ikan pari manta, dan berbagai jenis ikan karang.", foto: "img/gua.webp" },
-      { judul: "Mengunjungi Kampung Wisata Arborek", teks: "Pengunjung dapat mengenal kehidupan masyarakat pesisir Papua.", foto: "img/tari.webp" }
+      { judul: "Menjelajahi Kepulauan Wayag", teks: "Pengunjung dapat menikmati keindahan gugusan pulau karst dengan bentuk unik yang dikelilingi laguna biru jernih.", foto: "img/wyg.webp" },
+      { judul: "Diving Bersama Biota Laut", teks: "Jika beruntung, penyelam dapat melihat penyu, ikan pari manta, dan berbagai jenis ikan karang.", foto: "img/diving.jpeg" },
+      { judul: "Mengunjungi Kampung Wisata Arborek", teks: "Pengunjung dapat mengenal kehidupan masyarakat pesisir Papua.", foto: "img/rbo.jpg" }
     ],
-    penginapan: "Raja Ampat menawarkan pengalaman menginap yang beragam, mulai dari homestay sederhana milik masyarakat lokal di atas laut hingga resort eksklusif dengan bungalow menghadap panorama laut tropis.", penginapanFoto: "img/pape.jpg",
-    kuliner: "Wisatawan dapat mencicipi ikan bakar, papeda dengan kuah kuning, udang, cumi-cumi, serta berbagai hidangan tradisional yang menawarkan cita rasa khas pesisir Papua.", kulinerFoto: "img/kuner.png",
+    penginapan: "Raja Ampat menawarkan pengalaman menginap yang beragam, mulai dari homestay sederhana milik masyarakat lokal di atas laut hingga resort eksklusif dengan bungalow menghadap panorama laut tropis.", penginapanFoto: "img//sauna.jpg",
+    kuliner: "Wisatawan dapat mencicipi ikan bakar, papeda dengan kuah kuning, udang, cumi-cumi, serta berbagai hidangan tradisional yang menawarkan cita rasa khas pesisir Papua.", kulinerFoto: "img/apa.jpeg",
     lainnya: [
       { nama: "Danau Sentani", foto: "img/sentani.jpg", link: "daerah.html?id=danau-sentani" },
       { nama: "Teluk Triton", foto: "img/teluk.jpg", link: "daerah.html?id=teluk-triton" }
@@ -673,12 +673,12 @@ const daerah = {
     tentang: "Danau ini berada di kaki Pegunungan Cycloop dan terkenal dengan hamparan air yang luas, perbukitan hijau, serta pulau-pulau kecil yang tersebar di tengah danau. Selain keindahan alamnya, Danau Sentani juga menyimpan kekayaan budaya masyarakat setempat.",
     fakta: "Danau Sentani memiliki luas sekitar 9.360 hektare dan menjadi salah satu danau terluas di Indonesia bagian timur.",
     aktivitas: [
-      { judul: "Menyusuri Danau dengan Perahu", teks: "Wisatawan dapat berkeliling menggunakan perahu tradisional untuk menikmati hamparan danau, pulau-pulau kecil, serta pemandangan Pegunungan Cycloop.", foto: "img/surf.webp" },
-      { judul: "Mengunjungi Pulau Asei", teks: "Pengunjung dapat mengenal budaya masyarakat Sentani melalui kerajinan lukisan kulit kayu atau khombouw.", foto: "img/gua.webp" },
-      { judul: "Menyaksikan Festival Danau Sentani", teks: "Festival ini menampilkan pertunjukan tarian Isosolo di atas perahu, musik tradisional, kerajinan tangan, dan berbagai atraksi budaya.", foto: "img/tari.webp" }
+      { judul: "Menyusuri Danau dengan Perahu", teks: "Wisatawan dapat berkeliling menggunakan perahu tradisional untuk menikmati hamparan danau, pulau-pulau kecil, serta pemandangan Pegunungan Cycloop.", foto: "img/susur.jpeg" },
+      { judul: "Mengunjungi Pulau Asei", teks: "Pengunjung dapat mengenal budaya masyarakat Sentani melalui kerajinan lukisan kulit kayu atau khombouw.", foto: "img/asei.webp" },
+      { judul: "Menyaksikan Festival Danau Sentani", teks: "Festival ini menampilkan pertunjukan tarian Isosolo di atas perahu, musik tradisional, kerajinan tangan, dan berbagai atraksi budaya.", foto: "img/fest.jpg" }
     ],
-    penginapan: "Kawasan Sentani dan sekitarnya menyediakan berbagai pilihan akomodasi, mulai dari hotel modern dengan fasilitas lengkap hingga homestay. Lokasinya juga cukup strategis untuk menjangkau Danau Sentani maupun Bandara Sentani.", penginapanFoto: "img/pape.jpg",
-    kuliner: "Kuliner di sekitar Danau Sentani menawarkan aneka hidangan khas Papua dengan bahan dasar ikan air tawar dan sagu.", kulinerFoto: "img/kuner.png",
+    penginapan: "Kawasan Sentani dan sekitarnya menyediakan berbagai pilihan akomodasi, mulai dari hotel modern dengan fasilitas lengkap hingga homestay. Lokasinya juga cukup strategis untuk menjangkau Danau Sentani maupun Bandara Sentani.", penginapanFoto: "img/terbaik.jpg",
+    kuliner: "Kuliner di sekitar Danau Sentani menawarkan aneka hidangan khas Papua dengan bahan dasar ikan air tawar dan sagu.", kulinerFoto: "img/kang.jpeg",
     lainnya: [
       { nama: "Raja Ampat", foto: "img/raja.jpg", link: "daerah.html?id=raja-ampat" },
       { nama: "Lembah Baliem", foto: "img/lembah.jpg", link: "daerah.html?id=lembah-baliem" }
@@ -693,12 +693,12 @@ const daerah = {
     tentang: "Lembah Baliem merupakan kawasan wisata alam dan budaya yang berada di ketinggian sekitar 1.600–1.700 meter di atas permukaan laut, lembah ini dikelilingi pegunungan hijau yang megah serta menjadi tempat tinggal masyarakat adat, terutama Suku Dani atau Hubula.",
     fakta: "Lembah Baliem pertama kali dikenal dunia setelah ditemukan oleh penjelajah Amerika, Richard Archbold, melalui pengamatan dari pesawat pada 23 Juni 1938.",
     aktivitas: [
-      { judul: "Menjelajahi Perkampungan Adat", teks: "Wisatawan dapat mengunjungi kampung tradisional untuk melihat rumah Honai, kebun ubi jalar, serta mengenal kehidupan sehari-hari masyarakat adat.", foto: "img/surf.webp" },
-      { judul: "Trekking Menyusuri Lembah", teks: "Menyusuri jalan setapak di antara perbukitan, lembah hijau, dan perkampungan.", foto: "img/gua.webp" },
-      { judul: "Mengunjungi Pasir Putih Aikima", teks: "Tempat ini menjadi lokasi menarik untuk berfoto dan menikmati pemandangan alam yang berbeda dari biasanya.", foto: "img/tari.webp" }
+      { judul: "Menjelajahi Perkampungan Adat", teks: "Wisatawan dapat mengunjungi kampung tradisional untuk melihat rumah Honai, kebun ubi jalar, serta mengenal kehidupan sehari-hari masyarakat adat.", foto: "img/baliem.png" },
+      { judul: "Trekking Menyusuri Lembah", teks: "Menyusuri jalan setapak di antara perbukitan, lembah hijau, dan perkampungan.", foto: "img/menyusuri.webp" },
+      { judul: "Mengunjungi Pasir Putih Aikima", teks: "Tempat ini menjadi lokasi menarik untuk berfoto dan menikmati pemandangan alam yang berbeda dari biasanya.", foto: "img/pasir.jpeg" }
     ],
-    penginapan: "Kawasan Wamena dan sekitarnya menyediakan beberapa pilihan tempat menginap, mulai dari hotel di pusat kota hingga resort bernuansa alam yang menawarkan suasana pegunungan.", penginapanFoto: "img/pape.jpg",
-    kuliner: "Cita rasa kuliner Lembah Baliem banyak dipengaruhi hasil bumi dataran tinggi Papua, terutama ubi jalar atau petatas, sayuran lokal, serta olahan daging.", kulinerFoto: "img/kuner.png",
+    penginapan: "Kawasan Wamena dan sekitarnya menyediakan beberapa pilihan tempat menginap, mulai dari hotel di pusat kota hingga resort bernuansa alam yang menawarkan suasana pegunungan.", penginapanFoto: "img/valley.jpg",
+    kuliner: "Cita rasa kuliner Lembah Baliem banyak dipengaruhi hasil bumi dataran tinggi Papua, terutama ubi jalar atau petatas, sayuran lokal, serta olahan daging.", kulinerFoto: "img/kang.jpeg",
     lainnya: [
       { nama: "Raja Ampat", foto: "img/raja.jpg", link: "daerah.html?id=raja-ampat" },
       { nama: "Pegunungan Arfak", foto: "img/arfak.jpg", link: "daerah.html?id=pegunungan-arfak" }
@@ -713,12 +713,12 @@ const daerah = {
     tentang: "Wilayah ini terkenal dengan panorama pegunungan hijau, hutan hujan tropis, udara sejuk, serta keanekaragaman flora dan fauna. Kawasan ini juga menjadi tempat tinggal masyarakat adat Arfak yang terdiri dari empat kelompok besar, yaitu Suku Hatam, Meyakh, Sough, dan Moley.",
     fakta: "Pegunungan Arfak mempunyai dua danau yang dikenal sebagai Danau Anggi Giji atau Danau Laki-Laki dan Danau Anggi Gida atau Danau Perempuan.",
     aktivitas: [
-      { judul: "Menikmati Keindahan Danau Anggi", teks: "Wisatawan dapat bersantai di tepi danau sambil menikmati pemandangan air yang luas, perbukitan hijau, dan udara pegunungan yang sejuk.", foto: "img/surf.webp" },
-      { judul: "Mengamati Burung Cenderawasih", teks: "Pengunjung dapat mengikuti kegiatan pengamatan burung di kawasan hutan bersama pemandu lokal.", foto: "img/gua.webp" },
-      { judul: "Mengunjungi Kampung Wisata Kwau", teks: "Kampung ini menawarkan pengalaman wisata berbasis masyarakat, mulai dari pengamatan burung, berjalan menyusuri hutan, hingga mengenal kehidupan penduduk lokal.", foto: "img/tari.webp" }
+      { judul: "Menikmati Keindahan Danau Anggi", teks: "Wisatawan dapat bersantai di tepi danau sambil menikmati pemandangan air yang luas, perbukitan hijau, dan udara pegunungan yang sejuk.", foto: "img/anggi.webp" },
+      { judul: "Mengamati Burung Cenderawasih", teks: "Pengunjung dapat mengikuti kegiatan pengamatan burung di kawasan hutan bersama pemandu lokal.", foto: "img/cendra.jpg" },
+      { judul: "Mengunjungi Kampung Wisata Kwau", teks: "Kampung ini menawarkan pengalaman wisata berbasis masyarakat, mulai dari pengamatan burung, berjalan menyusuri hutan, hingga mengenal kehidupan penduduk lokal.", foto: "img/kwau.jpg" }
     ],
-    penginapan: "Wisatawan dapat menemukan homestay dan penginapan lokal di sekitar kawasan Anggi maupun kampung-kampung wisata, sementara hotel dengan fasilitas lebih lengkap tersedia di Manokwari.", penginapanFoto: "img/pape.jpg",
-    kuliner: "Kuliner khas Pegunungan Arfak banyak memanfaatkan hasil alam dan pertanian masyarakat setempat, seperti ubi jalar, sayuran lokal, serta ikan air tawar.", kulinerFoto: "img/kuner.png",
+    penginapan: "Wisatawan dapat menemukan homestay dan penginapan lokal di sekitar kawasan Anggi maupun kampung-kampung wisata, sementara hotel dengan fasilitas lebih lengkap tersedia di Manokwari.", penginapanFoto: "img/warga.jpeg",
+    kuliner: "Kuliner khas Pegunungan Arfak banyak memanfaatkan hasil alam dan pertanian masyarakat setempat.", kulinerFoto: "img/mimam.png",
     lainnya: [
       { nama: "Raja Ampat", foto: "img/raja.jpg", link: "daerah.html?id=raja-ampat" },
       { nama: "Lembah Baliem", foto: "img/lembah.jpg", link: "daerah.html?id=lembah-baliem" }
@@ -733,12 +733,12 @@ const daerah = {
     tentang: "Kawasan ini terkenal dengan gugusan pulau karst yang menjulang dari laut, air laut sebening kristal, serta keindahan terumbu karang yang memukau. Keindahan alamnya membuat Teluk Triton dijuluki The Lost Paradise dan sering disebut sebagai salah satu surga tersembunyi di Papua Barat.",
     fakta: "Pada dinding tebing batu terdapat lukisan kuno berwarna merah yang menggambarkan bentuk manusia, telapak tangan, ikan, dan berbagai motif lainnya.",
     aktivitas: [
-      { judul: "Island Hopping Menjelajahi Pulau Karst", teks: "Wisatawan dapat berkeliling menggunakan perahu untuk menikmati gugusan pulau karang dengan bentuk unik yang tersebar di tengah laut.", foto: "img/surf.webp" },
-      { judul: "Melihat Lukisan Prasejarah di Tebing Karst", teks: "Wisatawan dapat mengunjungi tebing-tebing batu yang menyimpan lukisan kuno peninggalan masyarakat masa lampau.", foto: "img/gua.webp" },
-      { judul: "Menikmati Pemandangan Sunset", teks: "Menjelang sore, wisatawan dapat menikmati perubahan warna langit di atas perairan Kaimana.", foto: "img/tari.webp" }
+      { judul: "Island Hopping Menjelajahi Pulau Karst", teks: "Wisatawan dapat berkeliling menggunakan perahu untuk menikmati gugusan pulau karang dengan bentuk unik yang tersebar di tengah laut.", foto: "img/karst.jpeg" },
+      { judul: "Melihat Lukisan Prasejarah di Tebing Karst", teks: "Wisatawan dapat mengunjungi tebing-tebing batu yang menyimpan lukisan kuno peninggalan masyarakat masa lampau.", foto: "img/gambar.webp" },
+      { judul: "Menikmati Pemandangan Sunset", teks: "Menjelang sore, wisatawan dapat menikmati perubahan warna langit di atas perairan Kaimana.", foto: "img/nikmat.jpeg" }
     ],
-    penginapan: "Pilihan tempat menginap di kawasan Teluk Triton terdiri dari resort bernuansa alam dan penginapan lokal di sekitar teluk.", penginapanFoto: "img/pape.jpg",
-    kuliner: "Wisata kuliner di sekitar Teluk Triton dan Kota Kaimana menawarkan aneka hidangan laut segar serta makanan khas Papua.", kulinerFoto: "img/kuner.png",
+    penginapan: "Pilihan tempat menginap di kawasan Teluk Triton terdiri dari resort bernuansa alam dan penginapan lokal di sekitar teluk.", penginapanFoto: "img/grand.jpeg",
+    kuliner: "Wisata kuliner di sekitar Teluk Triton dan Kota Kaimana menawarkan aneka hidangan laut segar serta makanan khas Papua.", kulinerFoto: "img/papeda.webp",
     lainnya: [
       { nama: "Danau Sentani", foto: "img/sentani.jpg", link: "daerah.html?id=danau-sentani" },
       { nama: "Lembah Baliem", foto: "img/lembah.jpg", link: "daerah.html?id=lembah-baliem" }
