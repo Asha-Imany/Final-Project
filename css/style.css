@@ -389,3 +389,218 @@ section {
   border-radius: 0.38rem;
   background: var(--putih);
 }
+
+@media (max-width: 1200px) {
+  .nav-tengah {
+    gap: 1.5rem;
+  }
+
+  .hero {
+    padding-inline: 8vw 4vw;
+  }
+
+  .hero-teks {
+    max-width: 48%;
+  }
+}
+
+@media (max-width: 993px) {
+  .nav-tengah {
+    gap: 1.13rem;
+    font-size: 0.7rem;
+  }
+
+  .hero {
+    padding-inline: 10vw 4vw;
+  }
+
+  .hero-teks {
+    max-width: 50%;
+  }
+
+  .kartu-wrap {
+    left: 54%;
+    gap: 0.63rem;
+  }
+
+  .kartu-slide {
+    flex-basis: clamp(7rem, 15vw, 10rem);
+  }
+}
+
+@media (max-width: 768px) {
+  body.home .nav,
+  .nav {
+    padding: 0.88rem 1.25rem;
+  }
+
+  .logo img {
+    width: 120px;
+  }
+
+  .nav-tengah {
+    display: none;
+  }
+
+  .hero {
+    align-items: flex-end;
+    padding: 6.5rem 1.5rem 4.5rem;
+  }
+
+  .rail {
+    display: none;
+  }
+
+  .hero-teks {
+    max-width: 100%;
+    margin-top: 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 8vw, 3.2rem);
+  }
+
+  .hero-deskripsi {
+    max-width: 100%;
+    font-size: 0.85rem;
+    margin: 0.75rem 0 1.25rem;
+  }
+
+  .kartu-wrap {
+    top: 5.5rem;
+    left: 0;
+    right: 0;
+    gap: 0.75rem;
+    padding: 0 1.5rem 0.5rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .kartu-wrap::-webkit-scrollbar {
+    display: none;
+  }
+
+  .kartu-slide {
+    flex: 0 0 8rem;
+    scroll-snap-align: start;
+  }
+
+  .kartu-slide + .kartu-slide {
+    margin-top: 0;
+  }
+
+  .kartu-slide:first-child .ks-foto {
+    aspect-ratio: 4 / 5;
+  }
+
+  .ks-simpan {
+    top: 3.2rem;
+    right: 0.4rem;
+  }
+
+  .titik {
+    bottom: 1.25rem;
+  }
+}
+
+@media (max-width: 617px) {
+  .logo img {
+    width: 105px;
+  }
+
+  .hero {
+    padding: 6rem 1.25rem 4.25rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.8rem, 9vw, 2.6rem);
+  }
+
+  .kartu-wrap {
+    top: 5.25rem;
+    padding-inline: 1.25rem;
+  }
+
+  .kartu-slide {
+    flex-basis: 7rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .nav-kanan span {
+    display: none;
+  }
+
+  .logo img {
+    width: 95px;
+  }
+
+  .hero {
+    padding: 5.5rem 1rem 4rem;
+  }
+
+  .hero-deskripsi {
+    font-size: 0.8rem;
+  }
+
+  .kartu-wrap {
+    top: 5rem;
+    padding-inline: 1rem;
+  }
+
+  .kartu-slide {
+    flex-basis: 6.4rem;
+  }
+
+  .ks-nama {
+    font-size: 0.62rem;
+  }
+
+  .btn-explore {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 356px) {
+  .logo img {
+    width: 85px;
+  }
+
+  .hero {
+    padding: 5rem 0.88rem 3.75rem;
+  }
+
+  .hero h1 {
+    font-size: 1.65rem;
+  }
+
+  .hero-deskripsi {
+    font-size: 0.75rem;
+  }
+
+  .kartu-slide {
+    flex-basis: 5.8rem;
+  }
+
+  .btn-explore {
+    padding: 0.65rem 0.88rem 0.65rem 1.13rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .hero {
+    min-height: 32rem;
+  }
+
+  .kartu-wrap {
+    display: none;
+  }
+
+  .hero-teks {
+    max-width: 70%;
+  }
+}
